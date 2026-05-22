@@ -1,0 +1,21 @@
+example_id,raw_output_first_50_chars,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy
+eval_doc_01,"{""vendor"":""Acme Corp"",""invoice_number"":""INV-40",True,True,1.0,0.96
+eval_doc_02,"{""vendor"":""Zenith Supplies"",""invoice_number"":",True,True,1.0,0.95
+eval_doc_03,"{""vendor"":""Global Foods"",""invoice_number"":""IN",True,True,1.0,0.91
+eval_doc_04,"{""buyer"":""Acme Retail"",""supplier"":""Prime Solu",True,True,1.0,0.93
+eval_doc_05,"{""buyer"":""HealthPlus"",""supplier"":""Global Sup",True,True,1.0,0.94
+eval_doc_06,"{""buyer"":""FinServe"",""supplier"":""Metro Goods",True,True,1.0,0.9
+eval_doc_07,"{""vendor"":""Atlas Labs"",""invoice_number"":""INV-4",True,True,1.0,0.88
+eval_doc_08,"{""vendor"":""Atlas Labs"",""invoice_number"":""INV-4",True,True,1.0,0.95
+eval_doc_09,"{""vendor"":""Tata Steel"",""invoice_number"":""INV-4",True,True,1.0,0.94
+eval_doc_10,"{""vendor"":""Tata Steel"",""invoice_number"":""INV-4",True,True,1.0,0.95
+eval_doc_11,"{""buyer"":""LogiCorp"",""supplier"":""Sunrise Exp",True,True,1.0,0.92
+eval_doc_12,"{""buyer"":""Bharat Traders"",""supplier"":""Prime",True,True,1.0,0.93
+eval_doc_13,"{""vendor"":""Global Foods"",""invoice_number"":""IN",True,True,1.0,0.94
+eval_doc_14,"{""vendor"":""Zenith Supplies"",""invoice_number"":",True,True,1.0,0.96
+eval_doc_15,"{""buyer"":""Acme Retail"",""supplier"":""Global Su",True,True,1.0,0.92
+eval_doc_16,"{""buyer"":""HealthPlus"",""supplier"":""Metro Good",True,False,0.75,0.79
+eval_doc_17,"{""buyer"":""HealthPlus"",""supplier"":""Metro Goods",True,True,1.0,0.95
+eval_doc_18,"{""vendor"":""Acme Corp"",""invoice_number"":""INV-4",True,True,1.0,0.94
+eval_doc_19,"{""vendor"":""Acme Corp"",""invoice_number"":""INV-4",True,True,1.0,0.95
+eval_doc_20,"{""buyer"":""FinServe"",""supplier"":""Sunrise Exp",True,False,0.875,0.84
